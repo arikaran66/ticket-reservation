@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="screen-buttons">
+        <button onclick="mobileView()">Mobile</button>
+        <button onclick="tabletView()">Tablet</button>
+        <button onclick="laptopView()">Laptop</button>
+    </div>
+
+    <header>
+        <h1>TicketGo</h1>
+        <p>Easy Ticket Reservation System</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <section class="welcome">
+
+        <h2>Book Your Journey</h2>
+
+        <p>
+            Welcome to TicketGo. Reserve your ticket
+            quickly and easily from anywhere.
+        </p>
+
+        <p>
+            Enter your travel details and confirm
+            your reservation in a few simple steps.
+        </p>
+
+        <a href="reservation.html">
+            <button class="main-button">Book Ticket</button>
+        </a>
+
+    </section>
+
+    <script>
+        function mobileView() {
+            document.body.className = "mobile";
+        }
+
+        function tabletView() {
+            document.body.className = "tablet";
+        }
+
+        function laptopView() {
+            document.body.className = "laptop";
+        }
+    </script>
+
+</body>
+</html>

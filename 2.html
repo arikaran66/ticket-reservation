@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=<form<>,initial-scale=1.0">
+        <title>Documentation</title>
+
+    </head>
+    <body>
+        <script>
+            function registerListeners(object,messageNuber){
+                object.addEventListener=("focus",function(){helpText.innerHTML=helpArray[messageNuber]})
+                object.addEventListener=("blur")
+            }
+            function init(){
+                helpText=document.getElementById("helptext");
+                registerListeners(document.getElementById("name"),0);
+                registerListeners(document.getElementById("email"),1);
+                registerListeners(document.getElementById("submit"),2);
+                registerListeners(document.getElementById("reset"),3);
+
+                var myform=document.getElementById("myform");
+                return.addEventListener("submit")
+                window.addEventListener("load",int,false);
+
+
+            }
+            </script>
+        <form action="" type="post">
+            <label>name</label>
+            <input type="text"><br>
+            <label>email</label>
+            <input type="email"><br>
+            <label>languages known</label>
+            <select name="languages" required>
+                <option value="1">Select language</option>
+                <option>C</option>
+                <option>Python</option>
+                <option>Java</option>
+            </select>
+             <script>
+                function disp(){
+                    var n=document.f1.r1.length;
+                    for(var i=0;i<n;i++)
+                    {
+                    if(document.f1.r1[i].checked)
+                    {
+                    res=document.f1.r1.[i].value;
+                    break;
+                }
+            }
+            alert(res);
+        }
+            </script>
+            <div>
+            <input type="radio" name="r1" onclick="handleClick(this)"value="c"/>C
+            <input type="radio" name="r1" onclick="hanldeclick(this)"value="C++"/>C++
+            <input type="button" value="click" onclick="disp()"/>
+            </div>
+           
+            <div>
+            <button type="submit">submit</button>
+            
+            <button type="reset" value="clear">reset</button>
+            </div>
+            
+
+        </form>
+    </body>
+</html>

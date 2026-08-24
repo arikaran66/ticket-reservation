@@ -1,0 +1,399 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fc;
+    color: #222;
+}
+
+/* Screen Size Buttons */
+
+.screen-buttons {
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 1000;
+    background-color: white;
+    padding: 6px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+.screen-buttons button {
+    background-color: white;
+    color: #444;
+    border: 1px solid #cccccc;
+    padding: 6px 12px;
+    margin: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.screen-buttons button:hover {
+    background-color: #e67e22;
+    color: white;
+    border-color: #e67e22;
+}
+
+/* Header */
+
+header {
+    background-color: white;
+    padding: 30px 60px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+header h1 {
+    margin: 0;
+    color: #e67e22;
+    font-size: 32px;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #777;
+    font-size: 15px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #333;
+    padding: 14px 60px;
+    text-align: right;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #f39c12;
+}
+
+/* Home */
+
+.welcome {
+    width: 75%;
+    margin: 70px auto;
+    padding: 55px;
+    background-color: white;
+    border-radius: 15px;
+    border-left: 6px solid #e67e22;
+    box-shadow: 0 4px 15px #dddddd;
+}
+
+.welcome h2 {
+    color: #333;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.welcome p {
+    color: #666;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Main Button */
+
+.main-button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.main-button:hover {
+    background-color: #cf711f;
+}
+
+/* Reservation Form */
+
+.form-container {
+    width: 500px;
+    margin: 45px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #dddddd;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #e67e22;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #e67e22;
+}
+
+input[type="submit"] {
+    margin-top: 25px;
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+input[type="submit"]:hover {
+    background-color: #cf711f;
+}
+
+input[type="reset"] {
+    margin-top: 10px;
+    background-color: #777777;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+input[type="reset"]:hover {
+    background-color: #555555;
+}
+
+/* About */
+
+.about-container {
+    width: 70%;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #dddddd;
+}
+
+.about-container h2 {
+    color: #e67e22;
+    margin-top: 0;
+}
+
+.about-container p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.about-container h3 {
+    color: #444;
+}
+
+.about-container li {
+    margin: 12px 0;
+    color: #555;
+}
+
+/* Success */
+
+.success {
+    width: 500px;
+    margin: 80px auto;
+    padding: 45px;
+    background-color: white;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #dddddd;
+}
+
+.success-mark {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    background-color: #27ae60;
+    color: white;
+    border-radius: 50%;
+    font-size: 40px;
+    line-height: 60px;
+}
+
+.success h2 {
+    color: #27ae60;
+    margin-bottom: 20px;
+}
+
+.success p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Mobile */
+
+body.mobile {
+    width: 375px;
+    min-height: 667px;
+    margin: 30px auto;
+    background-color: #f7f9fc;
+    border: 5px solid #222222;
+    border-radius: 25px;
+    overflow-x: hidden;
+}
+
+body.mobile .screen-buttons {
+    position: static;
+    text-align: center;
+    padding: 5px;
+    box-shadow: none;
+}
+
+body.mobile .screen-buttons button {
+    font-size: 11px;
+    padding: 5px 7px;
+}
+
+body.mobile header {
+    padding: 25px 20px;
+    text-align: center;
+}
+
+body.mobile header h1 {
+    font-size: 24px;
+}
+
+body.mobile header p {
+    font-size: 13px;
+}
+
+body.mobile nav {
+    padding: 12px 5px;
+    text-align: center;
+}
+
+body.mobile nav a {
+    margin: 5px;
+    font-size: 12px;
+}
+
+body.mobile .welcome {
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+body.mobile .welcome h2 {
+    font-size: 24px;
+}
+
+body.mobile .welcome p {
+    font-size: 14px;
+}
+
+body.mobile .form-container {
+    width: 90%;
+    margin: 25px auto;
+    padding: 22px;
+}
+
+body.mobile .about-container {
+    width: 90%;
+    margin: 25px auto;
+    padding: 22px;
+}
+
+body.mobile .success {
+    width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+/* Tablet */
+
+body.tablet {
+    width: 768px;
+    min-height: 1024px;
+    margin: 30px auto;
+    background-color: #f7f9fc;
+    border: 5px solid #222222;
+    border-radius: 18px;
+    overflow-x: hidden;
+}
+
+body.tablet .screen-buttons {
+    position: static;
+    text-align: right;
+    box-shadow: none;
+}
+
+body.tablet .welcome {
+    width: 80%;
+}
+
+body.tablet .form-container {
+    width: 500px;
+}
+
+body.tablet .about-container {
+    width: 70%;
+}
+
+body.tablet .success {
+    width: 500px;
+}
+
+/* Laptop */
+
+body.laptop {
+    width: 1200px;
+    min-height: 700px;
+    margin: 20px auto;
+    background-color: #f7f9fc;
+    border: 5px solid #222222;
+    border-radius: 12px;
+    overflow-x: hidden;
+}
+
+body.laptop .screen-buttons {
+    position: static;
+    text-align: right;
+    box-shadow: none;
+}
+
+body.laptop .welcome {
+    width: 75%;
+}
+
+body.laptop .form-container {
+    width: 500px;
+}
+
+body.laptop .about-container {
+    width: 70%;
+}
+
+body.laptop .success {
+    width: 500px;
+}

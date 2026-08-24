@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="screen-buttons">
+        <button onclick="mobileView()">Mobile</button>
+        <button onclick="tabletView()">Tablet</button>
+        <button onclick="laptopView()">Laptop</button>
+    </div>
+
+    <header>
+        <h1>TicketGo</h1>
+        <p>Ticket Reservation</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <section class="form-container">
+
+        <h2>Reserve Your Ticket</h2>
+
+        <form action="thankyou.html" method="post">
+
+            <label>Passenger Name</label>
+            <input type="text" name="name" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" name="mobile" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>From</label>
+            <select name="from" required>
+                <option value="">Select Place</option>
+                <option>Chennai</option>
+                <option>Madurai</option>
+                <option>Coimbatore</option>
+                <option>Trichy</option>
+                <option>Salem</option>
+            </select>
+
+            <label>To</label>
+            <select name="to" required>
+                <option value="">Select Place</option>
+                <option>Chennai</option>
+                <option>Madurai</option>
+                <option>Coimbatore</option>
+                <option>Trichy</option>
+                <option>Salem</option>
+            </select>
+
+            <label>Travel Date</label>
+            <input type="date" name="date" required>
+
+            <label>Ticket Type</label>
+            <select name="ticket" required>
+                <option value="">Select Ticket</option>
+                <option>Bus</option>
+                <option>Train</option>
+                <option>Movie</option>
+            </select>
+
+            <label>Number of Tickets</label>
+            <input type="number" name="tickets" min="1" max="10" required>
+
+            <label>Seat Preference</label>
+            <select name="seat" required>
+                <option value="">Select Seat</option>
+                <option>Window</option>
+                <option>Middle</option>
+                <option>Aisle</option>
+            </select>
+
+            <input type="submit" value="Confirm Reservation">
+
+            <input type="reset" value="Clear">
+
+        </form>
+
+    </section>
+
+    <script>
+        function mobileView() {
+            document.body.className = "mobile";
+        }
+
+        function tabletView() {
+            document.body.className = "tablet";
+        }
+
+        function laptopView() {
+            document.body.className = "laptop";
+        }
+    </script>
+
+</body>
+</html>

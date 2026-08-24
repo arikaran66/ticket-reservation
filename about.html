@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About TicketGo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="screen-buttons">
+        <button onclick="mobileView()">Mobile</button>
+        <button onclick="tabletView()">Tablet</button>
+        <button onclick="laptopView()">Laptop</button>
+    </div>
+
+    <header>
+        <h1>TicketGo</h1>
+        <p>Easy Ticket Reservation System</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <section class="about-container">
+
+        <h2>About TicketGo</h2>
+
+        <p>
+            TicketGo is a simple ticket reservation website
+            designed to make ticket booking easy and convenient.
+        </p>
+
+        <h3>Our Features</h3>
+
+        <ul>
+            <li>Simple ticket reservation</li>
+            <li>Passenger details form</li>
+            <li>Travel date selection</li>
+            <li>Seat preference selection</li>
+            <li>Quick booking confirmation</li>
+        </ul>
+
+        <h3>Ticket Types</h3>
+
+        <p>
+            Users can select different types of tickets
+            such as Bus, Train and Movie tickets.
+        </p>
+
+    </section>
+
+    <script>
+        function mobileView() {
+            document.body.className = "mobile";
+        }
+
+        function tabletView() {
+            document.body.className = "tablet";
+        }
+
+        function laptopView() {
+            document.body.className = "laptop";
+        }
+    </script>
+
+</body>
+</html>
